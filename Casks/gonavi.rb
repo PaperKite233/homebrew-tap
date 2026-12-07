@@ -1,9 +1,9 @@
 cask "gonavi" do
   arch arm: "Arm64", intel: "Amd64"
 
-  version "1.2.5"
-  sha256 arm:   "ac8e5cf4666fcf4a09a707b7b71c2cd0a6ef0f4b693428aba7a69f744be9eb24",
-         intel: "76ddbbb7684fe422931271ea2566dde6562c0547e2a45f294aeccda99192717b"
+  version "1.2.6"
+  sha256 arm:   "e78ccd6df8062a5a7886f0b5509585ea0f8bf5eb2a1a5ca1fa01dd66020c0a32",
+         intel: "4f502308efd030631422b3bca9d2893cd9c765ea6a006e5d89f4f36412f404bc"
 
   url "https://github.com/Syngnat/GoNavi/releases/download/v#{version}/GoNavi-#{version}-MacOS-#{arch}.dmg"
   name "GoNavi"
